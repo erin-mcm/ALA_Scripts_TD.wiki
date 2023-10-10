@@ -1,4 +1,4 @@
-# Welcome to the ALA_Scripts_TD wiki!
+# Welcome my home page!
 ## Maya
 ### Rule of thirds and fives tool
 This is an overlay for any camera in maya but is coded to fit a cinematic camera. It will create a rule a thirds rig and hide it if pressed again, then if you remove the rule of thirds and press the fives tool it will create an overlay of the fives grid over the camera, the focal length and aspet ration will not affect the grids and can adapt.
