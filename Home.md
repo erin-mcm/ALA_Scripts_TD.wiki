@@ -25,10 +25,10 @@ I recently dabbled in nuke coding and helping composition artists, some of the w
 ### Animation Playblast
 While working on coffee brake I had realised that animators did not have a playblast and this could cause major time issues therefore I had created this script that could ignore text, grease pencil, autoplay and stamp date and time with any specified frame ranges that the artists would like, all optional. The video demo of this can be found under animaiton playblast mp4 in my repository.
 
-Uploading subtitlesanimationpreview.mp4…
+https://github.com/erin-mcm/ALA_Scripts_TD/assets/118886768/6172b03c-db2a-47cd-b1d0-f184d2bb0892
 
 ### Turntable
-ANother issue that was raised was having a catered model turntable to see their asset in detial and rendered in Eevee (this can be changed to cycles easily but we rendered the short film in eevee). This can help modelers significantly in time and for reviews.
+Another issue that was raised was having a catered model turntable to see their asset in detial and rendered in Eevee (this can be changed to cycles easily but we rendered the short film in eevee). This can help modelers significantly in time and for reviews.
 
 https://github.com/erin-mcm/ALA_Scripts_TD/assets/118886768/24cc0a9d-83c8-49ff-9265-81a154d846f0
 
