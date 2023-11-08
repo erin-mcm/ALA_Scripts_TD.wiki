@@ -28,7 +28,7 @@ While working on coffee brake I had realised that animators did not have a playb
 https://github.com/erin-mcm/ALA_Scripts_TD/assets/118886768/6172b03c-db2a-47cd-b1d0-f184d2bb0892
 
 ### Turntable
-Another issue that was raised was having a catered model turntable to see their asset in detial and rendered in Eevee (this can be changed to cycles easily but we rendered the short film in eevee). This can help modelers significantly in time and for reviews.
+Another issue that was raised was having a catered model turntable to see their asset in detial and rendered in Eevee (this can be changed to cycles easily but we rendered the short film in eevee). This can help modelers significantly in time and for reviews. In the code you will notice that the script spawns in a sphere and then deletes the sphere. This sphere is created to the size of the model so that the camera will centre to perfectly fit the model inframe instead of having cutt off edges when it turns. I had to adapt to this as the camera would only centre on an object front on which can cause issues if it is longer than that cross-section.
 
 https://github.com/erin-mcm/ALA_Scripts_TD/assets/118886768/24cc0a9d-83c8-49ff-9265-81a154d846f0
 
